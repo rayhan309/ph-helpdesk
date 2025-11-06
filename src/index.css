@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+:root{
+    background-color: white;
+}
+
+.btns {
+    @apply text-lg font-semibold px-4 py-2 bg-purple-100 cursor-pointer text-purple-600
+}
+
+.btn-2 {
+    @apply font-semibold py-1 px-2 shadow rounded-md mr-2 cursor-pointer
+}
