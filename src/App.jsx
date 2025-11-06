@@ -1,5 +1,4 @@
-import './App.css'
-import Banner from './components/banner/Banner';
+import './App.css' 
  import Footer from './components/footer/Footer';
 import Navbar from './components/navber/Navber'
 import IssusManegments from './components/issuseManegments/IssusManegments';
